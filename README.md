@@ -12,14 +12,13 @@ Aplicación **Android** y **Windows** para crear notas de texto cifradas localme
 
 ## Requisitos
 
-- Flutter SDK (en este equipo: `C:\dev\flutter`)
+- Flutter SDK
 - Android: SDK 36 recomendado (`flutter doctor`)
 - Windows: Visual Studio Build Tools
 
 ## Ejecutar
 
 ```bash
-cd C:\dev\apps\cryptobj
 flutter pub get
 flutter run -d windows
 flutter run -d android
@@ -40,7 +39,3 @@ flutter build windows --release
 ## Licencia
 
 [MIT](LICENSE)
-
-## Nota
-
-La carpeta antigua `notas_cifradas` puede eliminarse manualmente cuando no esté en uso por el IDE.
