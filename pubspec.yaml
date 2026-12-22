@@ -1,0 +1,36 @@
+name: cryptobj
+description: Notas cifradas locales — Cryptobj
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  cryptography: ^2.9.0
+  local_auth: ^3.0.4
+  flutter_secure_storage: ^11.2.0
+  path_provider: ^2.1.7
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  image_path: assets/icon/icon.png
+  android: true
+  adaptive_icon_background: "#175366"
+  adaptive_icon_foreground: assets/icon/icon_foreground.png
+  windows:
+    generate: true
+    image_path: assets/icon/icon.png
+    icon_size: 256
