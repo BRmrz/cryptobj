@@ -35,7 +35,7 @@ flutter build windows --release
 ## Ubicación de archivos
 
 - **Android:** `app_flutter/cryptobj/*.enote` (almacenamiento privado de la app).
-- **Windows:** `%APPDATA%\com.bramirez\Cryptobj\cryptobj\*.enote` (carpeta de datos de la app; evita el bloqueo de "Acceso controlado a carpetas" sobre Documentos).
+- **Windows:** `%APPDATA%\com.nombre_usuario\Cryptobj\cryptobj\*.enote` (carpeta de datos de la app; evita el bloqueo de "Acceso controlado a carpetas" sobre Documentos).
 
 ## Nota
 
