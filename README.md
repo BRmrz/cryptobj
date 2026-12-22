@@ -37,6 +37,10 @@ flutter build windows --release
 - **Android:** `app_flutter/cryptobj/*.enote` (almacenamiento privado de la app).
 - **Windows:** `%APPDATA%\com.nombre_usuario\Cryptobj\cryptobj\*.enote` (carpeta de datos de la app; evita el bloqueo de "Acceso controlado a carpetas" sobre Documentos).
 
+## Licencia
+
+[MIT](LICENSE)
+
 ## Nota
 
 La carpeta antigua `notas_cifradas` puede eliminarse manualmente cuando no esté en uso por el IDE.
